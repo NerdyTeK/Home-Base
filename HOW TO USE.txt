@@ -1,0 +1,51 @@
+Home Base: how to set it up
+===========================
+
+One window for all your projects, and shared notes so Claude and ChatGPT can take turns.
+
+Set it up
+  1. Unzip this folder anywhere you like, for example  D:\Home Base
+  2. Double-click "Home Base.exe". The first time, it makes the notes folder by itself.
+     Windows may say "Windows protected your PC", because this test version is not signed.
+     Press "More info", then "Run anyway". Not sure? The full source code is on GitHub.
+  3. Press "Add a project". Pick what you are making, type a name and paste the folder it
+     lives in. A new game, program, website or video project gets its plan notes, and folders
+     too if the project folder is empty. Nothing you have is written over.
+     New to all this? Take the quick tour, or open the "Learn" tab first.
+  4. Connect your AIs:
+       Claude Code or Codex     open the "AIs" tab, press "Copy start text", paste it in.
+       Claude chat or ChatGPT   press "Copy catch-up for a chat", paste it in. These can't
+                                save files: when they give you a hand-off note, press
+                                "Save an update" on the project and paste it.
+
+Every day
+  Projects    what to do next, where you left off, your own note
+  For you     questions the AIs have for you
+  Activity    what every AI finished
+  AIs         who is on what, and the buttons to connect them
+  Learn       short lessons: start a project (game, program, website, videos), talk to an AI,
+              show it pictures, chat or code chat, agents and swarms, best settings, notes,
+              your own AI at home, code languages, words to know, staying safe.
+              Also: every message to copy, your rules files, a sample project, and a check for
+              private things before you share something
+  Help        (or F1) the quick tour, answers, and a report you can give to your AI
+  Theme       eleven looks
+  The strip at the top shows who is working right now, and on which step.
+
+Hand a project from one AI to the other
+  Open the project, press "Copy start prompt", paste it in the other AI. It reads where the
+  last one stopped and goes on from there.
+
+Keep it safe
+  "Back up" on a project puts its folder and notes in zip files, in "backups\projects".
+  "target" and "node_modules" folders are left out, because a build makes them again.
+
+Good to know
+  Everything stays in this folder as plain text. Home Base sends nothing anywhere.
+  Your AIs can read everything in this folder. Keep passwords and keys out of the notes.
+  Only save an update that came from your own chat: your next AI will follow it.
+  Old versions of every changed note are kept in the "backups" folder.
+  To remove it, close the window and delete the folder. Your own projects are not touched.
+
+Found a problem?
+  Tell us at github.com/NerdyTeK. Take names and folders you want to keep private out first.

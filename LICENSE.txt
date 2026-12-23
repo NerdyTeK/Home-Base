@@ -1,0 +1,14 @@
+Home Base
+Copyright (c) 2026 TeK (NerdyTeK). All rights reserved.
+
+You may download, install and use this app for free, and share the original, unchanged zip file.
+You may read the source code and build it for your own use.
+You may not sell it, or publish changed copies of it or of its code as your own, without written
+permission from the author.
+
+It comes as it is, without any warranty. Keep a backup of anything important.
+
+The open source parts it uses keep their own licenses: see THIRD-PARTY.txt.
+
+Claude, ChatGPT and Codex are the trademarks of their owners. Home Base is not made, supported or
+endorsed by any of them.
